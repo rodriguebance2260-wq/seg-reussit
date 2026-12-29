@@ -1,0 +1,10 @@
+[
+  {
+    "matiere": "Gestion",
+    "question": "La gestion est principalement un processus qui consiste à :",
+    "options": ["Remplacer les objectifs...", "Planifier, organiser, diriger...", "Produire uniquement...", "Éviter toute prise..."],
+    "answer": 1,
+    "answer_letter": "B",
+    "explanation": "Ces quatre activités structurent la définition du cours."
+  }
+]
